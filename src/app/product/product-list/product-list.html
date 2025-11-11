@@ -1,0 +1,9 @@
+@if (products && products.length > 0) {
+  @for (product of products; track product.name) {
+    <div>
+      <h2>{{product.name}}</h2>
+    </div>
+  }
+} @else {
+  <p>Loading products or no products found...</p>
+}
