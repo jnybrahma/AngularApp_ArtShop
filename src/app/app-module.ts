@@ -5,6 +5,10 @@ import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
 import { ProductModule } from './product/product-module';
 import { provideHttpClient } from '@angular/common/http';
+import {MatToolbarModule} from '@angular/material/toolbar';
+import {MatButtonModule} from '@angular/material/button';
+import { CartModule } from './cart/cart-module';
+
 
 @NgModule({
   declarations: [
@@ -13,7 +17,10 @@ import { provideHttpClient } from '@angular/common/http';
   imports: [
     BrowserModule,
     AppRoutingModule,
-    ProductModule
+    ProductModule,
+    MatToolbarModule,
+    MatButtonModule,
+    CartModule
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),

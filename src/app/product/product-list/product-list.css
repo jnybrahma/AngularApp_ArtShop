@@ -1,0 +1,33 @@
+.product-card{
+    max-width: 250px;
+}
+
+.my-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  align-items: flex-start;
+}
+.my-flex-item {
+  flex: 0 1 calc(25% - 16px);  /* roughly 25% minus gap */
+  /* or flex: 1 1 25%; min-width: some px etc */
+}
+@media (max-width: 768px) {
+  .my-flex-item {
+    flex: 0 1 100%;
+  }
+}
+
+mat-card:hover{
+  transform: scale(1.05);
+  cursor:pointer;
+}
+
+mat-card{
+  transition: transform .2s;
+}
+
+.sort-dropdown{
+  margin-left: 20px;
+}
